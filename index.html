@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TCX Activity Analyzer - Proyecto</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Inicio</a></li>
+                <li><a href="app-javascript/index.html">JavaScript</a></li>
+                <li><a href="app-typescript/index.html">TypeScript</a></li>
+                <li><a href="app-webassembly/index.html">WebAssembly</a></li>
+                <li><button id="toggle-theme" class="theme-toggle">🌙</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img src="perfil.png" alt="Foto de perfil de Dayver David De la hoz Torregrosa" class="foto-perfil">
+            <h1>TCX Activity Analyzer</h1>
+            <p class="subtitulo">Procesamiento y análisis de datos deportivos en formato TCX</p>
+            <p class="descripcion">Tres aplicaciones web que demuestran el procesamiento de archivos XML (TCX) utilizando JavaScript, TypeScript y WebAssembly para visualización, análisis y procesamiento de actividades deportivas.</p>
+        </section>
+
+        <section class="contenido">
+            <h1>Aplicaciones del Proyecto</h1>
+            
+            <div class="proyectos-grid">
+                <article class="proyecto">
+                    <h2>🗺️ Route Mapper</h2>
+                    <p><strong>Lenguaje:</strong> JavaScript</p>
+                    <p><strong>Función:</strong> Visualización interactiva de rutas GPS en mapas</p>
+                    <p><strong>Características:</strong></p>
+                    <ul>
+                        <li>Parseo de archivos TCX</li>
+                        <li>Mapas interactivos (Leaflet.js)</li>
+                        <li>Marcadores inicio/fin</li>
+                        <li>Control de visualización</li>
+                    </ul>
+                    <a href="app-javascript/index.html" class="btn-app">Abrir aplicación →</a>
+                </article>
+
+                <article class="proyecto">
+                    <h2>📊 Performance Analyzer</h2>
+                    <p><strong>Lenguaje:</strong> TypeScript</p>
+                    <p><strong>Función:</strong> Análisis estadístico y métricas de rendimiento</p>
+                    <p><strong>Características:</strong></p>
+                    <ul>
+                        <li>Tipado fuerte de datos</li>
+                        <li>Gráficos de velocidad/HR</li>
+                        <li>Zonas de entrenamiento</li>
+                        <li>Dashboard interactivo</li>
+                    </ul>
+                    <a href="app-typescript/index.html" class="btn-app">Abrir aplicación →</a>
+                </article>
+
+                <article class="proyecto">
+                    <h2>⚡ Data Processor</h2>
+                    <p><strong>Lenguaje:</strong> WebAssembly (C++)</p>
+                    <p><strong>Función:</strong> Procesamiento masivo de alto rendimiento</p>
+                    <p><strong>Características:</strong></p>
+                    <ul>
+                        <li>Procesamiento múltiple</li>
+                        <li>Cálculos optimizados</li>
+                        <li>Filtrado avanzado</li>
+                        <li>Exportación CSV/JSON</li>
+                    </ul>
+                    <a href="app-webassembly/index.html" class="btn-app">Abrir aplicación →</a>
+                </article>
+            </div>
+
+            <article class="info-tcx">
+                <h2>📝 Sobre el Formato TCX</h2>
+                <p><strong>TCX (Training Center XML)</strong> es un formato de archivo XML desarrollado por Garmin para almacenar datos de actividades deportivas.</p>
+                <p><strong>Contiene:</strong> Puntos GPS (trackpoints), ritmo cardíaco, velocidad, distancia, tiempo, calorías y otros datos biométricos.</p>
+                <p><strong>Uso común:</strong> Relojes deportivos, aplicaciones de fitness (Strava, Garmin Connect, Polar Flow), análisis de entrenamientos.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Dayver David De la hoz Torregrosa. Universidad de Oviedo - Estándares y Computación Web.</p>
+    </footer>
+
+    <script src="js/theme.js"></script>
+</body>
+</html>

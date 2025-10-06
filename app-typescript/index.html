@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TCX Performance Analyzer - TypeScript</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📊 TCX Performance Analyzer</h1>
+            <p>Análisis estadístico y métricas de rendimiento</p>
+            <a href="../index.html" class="btn-back">← Volver al inicio</a>
+        </header>
+
+        <div class="upload-section">
+            <input type="file" id="tcxFile" accept=".tcx" class="file-input">
+            <label for="tcxFile" class="file-label">
+                📁 Seleccionar archivo TCX
+            </label>
+        </div>
+
+        <div id="stats" class="stats-container hidden">
+            <h2>Métricas de Rendimiento</h2>
+            
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <span class="metric-label">Pace Promedio</span>
+                    <span id="avgPace" class="metric-value">-</span>
+                </div>
+                <div class="metric-card">
+                    <span class="metric-label">Velocidad Promedio</span>
+                    <span id="avgSpeed" class="metric-value">-</span>
+                </div>
+                <div class="metric-card">
+                    <span class="metric-label">Ritmo Cardíaco Promedio</span>
+                    <span id="avgHR" class="metric-value">-</span>
+                </div>
+                <div class="metric-card">
+                    <span class="metric-label">Ritmo Cardíaco Máximo</span>
+                    <span id="maxHR" class="metric-value">-</span>
+                </div>
+                <div class="metric-card">
+                    <span class="metric-label">Ganancia de Elevación</span>
+                    <span id="elevation" class="metric-value">-</span>
+                </div>
+                <div class="metric-card">
+                    <span class="metric-label">Calorías por km</span>
+                    <span id="calPerKm" class="metric-value">-</span>
+                </div>
+            </div>
+
+            <div class="charts-section">
+                <div class="chart-container">
+                    <h3>Velocidad vs Tiempo</h3>
+                    <canvas id="speedChart"></canvas>
+                </div>
+                <div class="chart-container">
+                    <h3>Ritmo Cardíaco vs Tiempo</h3>
+                    <canvas id="hrChart"></canvas>
+                </div>
+            </div>
+
+            <div class="zones-section">
+                <h3>Zonas de Ritmo Cardíaco</h3>
+                <div id="hrZones" class="zones-container"></div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="./dist/main.js"></script>
+</body>
+</html>

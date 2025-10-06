@@ -1,0 +1,1 @@
+C:\Users\Administrador\Documents\Estandares\ y\ computacion\ WEB\tcx-project\app-webassembly\tcx-wasm\target\wasm32-unknown-unknown\release\tcx_wasm.wasm: C:\Users\Administrador\Documents\Estandares\ y\ computacion\ WEB\tcx-project\app-webassembly\tcx-wasm\src\lib.rs

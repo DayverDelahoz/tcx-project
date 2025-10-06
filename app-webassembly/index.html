@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TCX Data Processor - WebAssembly</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⚡ TCX Data Processor</h1>
+            <p>Procesamiento masivo y cálculos de alto rendimiento con WebAssembly</p>
+            <a href="../index.html" class="btn-back">← Volver al inicio</a>
+        </header>
+
+        <div class="upload-section">
+            <input type="file" id="tcxFiles" accept=".tcx" multiple class="file-input">
+            <label for="tcxFiles" class="file-label">
+                📁 Seleccionar archivos TCX (múltiples)
+            </label>
+            <p class="hint">Puedes seleccionar varios archivos para procesarlos simultáneamente</p>
+        </div>
+
+        <div id="processing" class="processing-info hidden">
+            <h3>⚙️ Procesando archivos...</h3>
+            <div class="progress-bar">
+                <div id="progress" class="progress-fill"></div>
+            </div>
+            <p id="progressText">0%</p>
+        </div>
+
+        <div id="results" class="results-container hidden">
+            <h2>Resultados del Procesamiento</h2>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-label">Archivos Procesados</span>
+                    <span id="filesCount" class="stat-value">0</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">Distancia Total</span>
+                    <span id="totalDistance" class="stat-value">0 km</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">Tiempo Total</span>
+                    <span id="totalTime" class="stat-value">0h 0m</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">Calorías Totales</span>
+                    <span id="totalCalories" class="stat-value">0</span>
+                </div>
+            </div>
+
+            <div class="performance-section">
+                <h3>⚡ Comparación de Rendimiento</h3>
+                <div class="performance-grid">
+                    <div class="perf-card">
+                        <span class="perf-label">JavaScript</span>
+                        <span id="jsTime" class="perf-value">-</span>
+                    </div>
+                    <div class="perf-card">
+                        <span class="perf-label">TypeScript</span>
+                        <span id="tsTime" class="perf-value">-</span>
+                    </div>
+                    <div class="perf-card highlight">
+                        <span class="perf-label">WebAssembly</span>
+                        <span id="wasmTime" class="perf-value">-</span>
+                    </div>
+                    <div class="perf-card">
+                        <span class="perf-label">Mejora WASM</span>
+                        <span id="improvement" class="perf-value">-</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="files-section">
+                <h3>📊 Análisis Individual</h3>
+                <div id="filesList" class="files-list"></div>
+            </div>
+
+            <div class="export-section">
+                <h3>💾 Exportar Resultados</h3>
+                <button onclick="exportCSV()" class="btn-export">📄 Exportar CSV</button>
+                <button onclick="exportJSON()" class="btn-export">📋 Exportar JSON</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
